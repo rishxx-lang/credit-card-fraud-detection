@@ -1,0 +1,6 @@
+policy,flagged,frauds_caught,false_alarms,total_cost,saved_vs_no_model
+Flag nothing,0,0,0,7729.26,0.0
+Flag everything,56962,75,56887,284435.0,-276705.74
+F1-optimal threshold (0.679),51,45,6,4138.84,3590.42
+Cost-optimal threshold (0.343),63,55,8,2975.03,4754.23
+Amount-aware rule (p x Amount > cost),61,24,37,2628.29,5100.97
